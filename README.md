@@ -1,0 +1,1 @@
+# solstint-installer
